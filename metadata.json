@@ -1,0 +1,6 @@
+{
+  "name": "Namma Krishi — Karnataka Farm Advisor Demo",
+  "description": "Mobile-first Karnataka farm advisory demo featuring Kolar drip-irrigated tomato and Mandya rainfed ragi profiles, mandi prices, fertilizer and irrigation planning, and Crop Doctor checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
